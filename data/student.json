@@ -1,0 +1,11 @@
+{
+    "student_id": "1",
+    "name": "Rahul Sharma",
+    "age": 18,
+    "class": "12th",
+    "marks": {
+        "python": 85,
+        "mathematics": 90,
+        "english": 78
+    }
+}
