@@ -11,3 +11,5 @@ def stLoad():
 
 def stSave():
     None
+
+stLoad()
